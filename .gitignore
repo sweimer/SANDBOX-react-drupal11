@@ -1,0 +1,28 @@
+# Drupal core and contrib
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+
+# Composer dependencies
+/vendor/
+/web/modules/composer/
+/web/themes/composer/
+
+# DDEV config
+/.ddev/
+
+# IDE and OS files
+*.swp
+*.swo
+*.DS_Store
+.idea/
+.vscode/
+
+# Files directory
+/web/sites/*/files/
+
+# Environment files
+.env
+.env.local
+.envrc
